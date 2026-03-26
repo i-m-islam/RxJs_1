@@ -1,0 +1,12 @@
+<h1>RxJS course</h1>
+
+<!-- is main ham 1 template variiable bnayn gy us k sath ham hash # use krty hyn #search or agr is ka refrence typescript file main chahyiea to decorator ka use krnna prta ha. ViewChild jis kooo angular sy impoort kryn gy -->
+
+<input type="text" #search />
+
+<div>
+  <div *ngFor = "let u of users" style="display: flex; margin: 10px">
+    <img [src]="u.avatar_url" style="width: 50px; height: auto; border-radius: 10px;"/>
+    <h4>{{ u.login }}</h4>
+  </div>
+</div>
